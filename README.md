@@ -33,20 +33,20 @@
 1. True-False ใช้  < > <= >=
 
     && = and
+
     || = or
+
     ! = not
+
     if (x=0){} ก็คือ if False จะไปที่ else ทันที
 
 เพราะ 0 0.0 \0 เป็น False ไม่ได้มี '' {} เหมือน python จะ syntax error นะ ที่เหลือก็จะเป็น True เพราะไม่เป็น 0
 2. atoi = int, atof = double, atoll = long long ใช้ <stdlib.h>
 3.  %d = ตาม default
-
     %02d = int สองตำแหน่ง
-
     %c = ตัวอักษรตัวเดียว
-    
     %s = ตัวอักษรหลายตัว
-4. if / else if / else (condition){blockคำสั่ง ;}
+4. if / else if / else (condition){block คำสั่ง ;}
 ถ้าใส่ ; ที่หลัง if มันจะถือว่าจบเลย ส่วน {block} จะกลายเป็นคำสั่งทั่วไป
 5. while / while (1) แทน while True
 ต้องกำหนดค่า default ก่อน ต้องมี conditon และ update ค่าตัวแปร (while True ไม่ต้องกำหนด default)
