@@ -45,6 +45,8 @@
 ถ้าใส่ ; ที่หลัง if มันจะถือว่าจบเลย ส่วน {block} จะกลายเป็นคำสั่งทั่วไป
 5. while / while (1) แทน while True
 ต้องกำหนดค่า default ก่อน ต้องมี conditon และ update ค่าตัวแปร (while True ไม่ต้องกำหนด default)
+
+--------------------------
 ex: 
     int i = 1;
     while (i < 5) {
@@ -53,6 +55,8 @@ ex:
     }
     return 0;
 6. for (default; condition; update){block ;} ไม่ต้องอัปเดตใน block เหมือน while
+
+--------------------------
 ex:
     for (int i = 1; i<=5; i++) {
         printf("i = %d\n", i);
@@ -60,6 +64,8 @@ ex:
     return 0;
 7. ใช้ '&'*3 แบบ python ไม่ได้นะ
 8. getchar(); รับตัวอักษรตัวเดียว แปลง ASCII และ return เป็น int 
+
+--------------------------
 ex:
     int ch = getchar(); // ใส่ '7' จะเอาไปแปลง ได้ 55
     if (ch < '0')       // 55 < 48 เป็น False -> else
