@@ -31,15 +31,20 @@
 ## WEEK 2
 
 1. True-False ใช้  < > <= >=
+
     && = and
     || = or
     ! = not
     if (x=0){} ก็คือ if False จะไปที่ else ทันที
+
 เพราะ 0 0.0 \0 เป็น False ไม่ได้มี '' {} เหมือน python จะ syntax error นะ ที่เหลือก็จะเป็น True เพราะไม่เป็น 0
 2. atoi = int, atof = double, atoll = long long ใช้ <stdlib.h>
 3.  %d = ตาม default
+
     %02d = int สองตำแหน่ง
+
     %c = ตัวอักษรตัวเดียว
+    
     %s = ตัวอักษรหลายตัว
 4. if / else if / else (condition){blockคำสั่ง ;}
 ถ้าใส่ ; ที่หลัง if มันจะถือว่าจบเลย ส่วน {block} จะกลายเป็นคำสั่งทั่วไป
@@ -57,12 +62,14 @@ while Ex:
         printf("hello %d\n", i); 
         i++;
     }
-    return 0; ---
+    return 0;
+
 for Ex:
     for (int i = 1; i<=5; i++) {
         printf("i = %d\n", i);
     }
-    return 0; ---
+    return 0; 
+    
 getchar Ex:
     int ch = getchar(); // ใส่ '7' จะเอาไปแปลง ได้ 55
     if (ch < '0')       // 55 < 48 เป็น False -> else
