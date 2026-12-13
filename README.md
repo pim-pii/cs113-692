@@ -31,15 +31,10 @@
 ## WEEK 2
 
 1. True-False ใช้  < > <= >=
-
     && = and
-
     || = or
-
     ! = not
-
     if (x=0){} ก็คือ if False จะไปที่ else ทันที
-
 เพราะ 0 0.0 \0 เป็น False ไม่ได้มี '' {} เหมือน python จะ syntax error นะ ที่เหลือก็จะเป็น True เพราะไม่เป็น 0
 2. atoi = int, atof = double, atoll = long long ใช้ <stdlib.h>
 3.  %d = ตาม default
