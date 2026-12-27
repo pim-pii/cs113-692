@@ -4,18 +4,20 @@
 // count target in n
 int count_target(int n, int target)
 {
-    for (n; n[i] != '\0'; i++){
-        if (n[i] == x) {
+    int count = 0;
+
+    if (n == 0 && target == 0) {
+        return 1;
+    }
+
+    int i = 0;
+
+    for (n = n; n > 0; n = n/10){ //จบลูปแรกก็ตัดตัวท้ายที่ดูไปแล้วออก
+        if (n % 10 == target) { //ดึงตัวสุดท้ายมาดู ตรงมั้ย?
             count++;
         }
     }
-
-
-
-
-
-
-  
+    return count;
                                                          
 }
 
